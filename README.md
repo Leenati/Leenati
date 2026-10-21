@@ -131,14 +131,6 @@ A Minecraft server project focused on gameplay, server infrastructure, performan
 
 <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Leenati&hide_border=true&background=090014&ring=712CF9&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=BC8CFF&currStreakNum=FFFFFF&sideNums=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 
-<br/><br/>
-
-<img src="./assets/activity.svg" width="95%" alt="GitHub contribution activity graph"/>
-
-<br/><br/>
-
-<img src="./assets/trophy.svg" width="95%" alt="GitHub profile trophies"/>
-
 </div>
 
 ---
