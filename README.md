@@ -107,24 +107,6 @@ A Minecraft server project focused on gameplay, server infrastructure, performan
 </a>
 
 </td>
-<td width="50%" valign="top">
-
-### 🍞 Bread GDPS
-
-**Geometry Dash private server**
-
-A self-hosted Geometry Dash private server project with custom branding and backend infrastructure.
-
-**Focus areas**
-- Backend services and database infrastructure
-- Deployment and reverse proxy configuration
-- Self-hosted services and maintenance
-
-<a href="https://gdps.breadland.fun/">
-  <img src="https://img.shields.io/badge/WEBSITE-gdps.breadland.fun-712CF9?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=090014" alt="Bread GDPS website"/>
-</a>
-
-</td>
   </tr>
 </table>
 
