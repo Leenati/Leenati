@@ -38,7 +38,7 @@ const leenati = {
     "Game server infrastructure",
     "Automation & experiments"
   ],
-  currentlyBuilding: ["Breadland", "Bread GDPS"],
+  currentlyBuilding: ["Breadland"]
   mindset: "Learn by building",
 };
 ```
