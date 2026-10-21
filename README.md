@@ -133,11 +133,11 @@ A Minecraft server project focused on gameplay, server infrastructure, performan
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Leenati&bg_color=090014&color=C9D1D9&line=712CF9&point=00E5FF&area=true&area_color=30105E&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity graph"/>
+<img src="./assets/activity.svg" width="95%" alt="GitHub contribution activity graph"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=Leenati&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub profile trophies"/>
+<img src="./assets/trophy.svg" width="95%" alt="GitHub profile trophies"/>
 
 </div>
 
