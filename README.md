@@ -121,9 +121,6 @@ A Minecraft server project focused on gameplay, server infrastructure, performan
 <div align="center">
 
 <a href="https://github.com/Leenati">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Leenati&show_icons=true&hide_border=true&bg_color=090014&title_color=00E5FF&text_color=C9D1D9&icon_color=BC8CFF&ring_color=712CF9&include_all_commits=true&count_private=true" alt="Leenati GitHub statistics"/>
-</a>
-<a href="https://github.com/Leenati">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leenati&layout=compact&langs_count=8&hide_border=true&bg_color=090014&title_color=00E5FF&text_color=C9D1D9&icon_color=BC8CFF" alt="Most used programming languages"/>
 </a>
 
