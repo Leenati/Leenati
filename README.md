@@ -3,9 +3,9 @@
 
   <br/>
 
-  <a href="https://breadland.fun/"><img src="https://img.shields.io/badge/Breadland-Project-5eead4?style=flat-square&labelColor=211336" alt="Breadland"/></a>
-  <a href="https://github.com/Leenati?tab=repositories"><img src="https://img.shields.io/badge/Explore-repositories-a78bfa?style=flat-square&logo=github&labelColor=211336" alt="Repositories"/></a>
-  <a href="https://github.com/Leenati?tab=followers"><img src="https://img.shields.io/github/followers/Leenati?style=flat-square&color=a78bfa&labelColor=211336&logo=github" alt="Followers"/></a>
+  <a href="https://breadland.fun/"><img src="assets/badge-breadland.svg" alt="Breadland"/></a>
+  <a href="https://github.com/Leenati?tab=repositories"><img src="assets/badge-repositories.svg" alt="Repositories"/></a>
+  <a href="https://github.com/Leenati?tab=followers"><img src="assets/badge-followers.svg" alt="Followers"/></a>
 </div>
 
 ## About me
