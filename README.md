@@ -1,177 +1,54 @@
-
-<!--
-  Leenati — GitHub Profile README
-  Theme: Neon Cyber / Dark Future
--->
-
 <div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090014,35:30105E,70:712CF9,100:00E5FF&text=LEENATI&fontColor=FFFFFF&fontSize=72&fontAlignY=38&desc=CODE%20%E2%80%A2%20SERVERS%20%E2%80%A2%20EXPERIMENTS&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Leenati — Neon Cyber banner"/>
+  <img src="assets/profile-banner.svg" width="100%" alt="Leenati — Developer and server administrator" />
 
   <br/>
 
-  <a href="https://github.com/Leenati">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&repeat=true&width=650&height=55&lines=Node.js+developer+in+progress;Building+projects+and+server+infrastructure;Breaking+things.+Learning.+Building+again." alt="Typing introduction"/>
-  </a>
+  <a href="https://breadland.fun/"><img src="https://img.shields.io/badge/Breadland-Project-5eead4?style=flat-square&labelColor=211336" alt="Breadland"/></a>
+  <a href="https://github.com/Leenati?tab=repositories"><img src="https://img.shields.io/badge/Explore-repositories-a78bfa?style=flat-square&logo=github&labelColor=211336" alt="Repositories"/></a>
+  <a href="https://github.com/Leenati?tab=followers"><img src="https://img.shields.io/github/followers/Leenati?style=flat-square&color=a78bfa&labelColor=211336&logo=github" alt="Followers"/></a>
+</div>
 
+## About me
+
+I'm a Node.js developer and server administrator interested in building reliable software, optimizing game servers and automating the things that shouldn't need manual work.
+
+- **Development:** backend services, APIs, bots and practical tools.
+- **Infrastructure:** Linux, Docker, networking, deployment and performance profiling.
+- **Games:** Minecraft server systems, Geometry Dash tooling and experiments.
+
+## Projects
+
+| Project | What it's about |
+| :--- | :--- |
+| [**Breadland**](https://breadland.fun/) | A Minecraft server network — gameplay systems, infrastructure, plugin integration and performance optimization. |
+| **Game tooling** | Experiments with recording, replays and utilities for games. |
+| [**Mega-Hack-Translate**](https://github.com/Leenati/Mega-Hack-Translate) | A repository related to the Mega Hack translation project. |
+| [**Fluffy-Admin**](https://github.com/Leenati/Fluffy-Admin) | A public project repository. |
+
+## Toolbox
+
+**Development**
+
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,html,css&theme=dark" alt="JavaScript, TypeScript, Node.js, HTML and CSS" />
+
+**Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx,mysql,redis,bash,git,github&theme=dark" alt="Linux, Docker, Nginx, MySQL-compatible databases, Redis, Bash, Git and GitHub" />
+
+## GitHub activity
+
+<div align="center">
+  <a href="https://github.com/Leenati"><img src="assets/activity.svg" width="100%" alt="Commit contributions and activity streaks" /></a>
   <br/>
-
-  <img src="https://komarev.com/ghpvc/?username=Leenati&style=for-the-badge&color=712CF9&label=PROFILE+VIEWS" alt="Profile views"/>
-  <a href="https://github.com/Leenati?tab=followers">
-    <img src="https://img.shields.io/github/followers/Leenati?style=for-the-badge&logo=github&color=00E5FF&labelColor=090014&label=FOLLOWERS" alt="GitHub followers"/>
-  </a>
-  <a href="https://github.com/Leenati?tab=repositories">
-    <img src="https://img.shields.io/badge/FOCUS-CODE%20%2F%20INFRA-712CF9?style=for-the-badge&labelColor=090014" alt="Current focus"/>
-  </a>
-
+  <a href="https://github.com/Leenati"><img src="https://streak-stats.demolab.com?user=Leenati&hide_border=true&background=0B1020&ring=A78BFA&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=C4B5FD&currStreakNum=F5F3FF&sideNums=E2E8F0&dates=A5B4CF&border_radius=12" alt="Live GitHub contribution streak" /></a>
 </div>
 
----
-
-## `> whoami`
-
-```js
-const leenati = {
-  role: "Developer & Server Administrator",
-  focus: [
-    "Backend development",
-    "Game server infrastructure",
-    "Automation & experiments"
-  ],
-  currentlyBuilding: ["Breadland"]
-  mindset: "Learn by building",
-};
-```
-
-I'm a developer interested in the things behind the interface — backend logic, server infrastructure, automation, and systems that need to work reliably.
-
-I enjoy experimenting with code, managing game servers, optimizing performance, and turning ideas into working projects.
-
-- ⚙️ Working with **Node.js** and backend development.
-- 🖥️ Exploring **Linux, Docker, networking, and server administration**.
-- 🎮 Building and maintaining projects around Minecraft and Geometry Dash.
-- 🧪 Always experimenting, debugging, and learning something new.
+<sub>Commit totals count GitHub-recognized commits over the last 365 UTC calendar days in repositories accessible to the authenticated statistics generator. The live streak is based on GitHub's visible contribution calendar, including anonymized private contributions when enabled. No private repository names or credentials are published.</sub>
 
 ---
-
-## `> tech_stack`
 
 <div align="center">
-
-### Languages & Development
-
-<img src="https://skillicons.dev/icons?i=js,nodejs,ts,html,css&theme=dark" alt="Development technologies"/>
-
-### Infrastructure & Tools
-
-<img src="https://skillicons.dev/icons?i=linux,docker,nginx,mysql,git,github,bash&theme=dark" alt="Infrastructure and developer tools"/>
-
-</div>
-
-<details>
-  <summary><b>⚡ Areas I'm exploring</b></summary>
+  <b>Build. Break. Debug. Improve. Repeat.</b>
   <br/>
-
-  - Backend architecture and APIs
-  - Server performance and resource optimization
-  - Linux administration and deployment workflows
-  - Networking, reverse proxies, and secure configurations
-  - Minecraft server internals, plugins, and performance tuning
-  - Automation and self-hosted services
-
-</details>
-
----
-
-## `> featured_projects`
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🍞 Breadland
-
-**Minecraft server ecosystem**
-
-A Minecraft server project focused on gameplay, server infrastructure, performance, and a customized multiplayer experience.
-
-**Focus areas**
-- Server configuration and optimization
-- Plugin ecosystem and gameplay systems
-- Infrastructure and network management
-
-<a href="https://breadland.fun/">
-  <img src="https://img.shields.io/badge/WEBSITE-breadland.fun-00E5FF?style=for-the-badge&logo=minecraft&logoColor=white&labelColor=090014" alt="Breadland website"/>
-</a>
-
-</td>
-  </tr>
-</table>
-
+  <sub>Probably one more terminal window than necessary.</sub>
 </div>
-
-> More projects and source code will be linked here as their public repositories become available.
-
----
-
-## `> github_stats`
-
-<div align="center">
-
-<a href="https://github.com/Leenati">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leenati&layout=compact&langs_count=8&hide_border=true&bg_color=090014&title_color=00E5FF&text_color=C9D1D9&icon_color=BC8CFF" alt="Most used programming languages"/>
-</a>
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Leenati&hide_border=true&background=090014&ring=712CF9&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=BC8CFF&currStreakNum=FFFFFF&sideNums=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## `> currently_learning`
-
-<div align="center">
-
-| Area | Direction |
-|:---|:---|
-| `BACKEND` | Node.js, APIs, application architecture |
-| `INFRA` | Linux, Docker, reverse proxies |
-| `PERFORMANCE` | Profiling, optimization, troubleshooting |
-| `GAMING` | Minecraft server internals and custom systems |
-| `EXPERIMENTS` | Self-hosted tools and side projects |
-
-</div>
-
----
-
-## `> activity`
-
-<div align="center">
-
-<a href="https://github.com/Leenati?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-712CF9?style=for-the-badge&logo=github&logoColor=white&labelColor=090014" alt="Explore repositories"/>
-</a>
-
-<a href="https://github.com/Leenati?tab=activity">
-  <img src="https://img.shields.io/badge/VIEW-ACTIVITY-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=090014" alt="View activity"/>
-</a>
-
-<br/><br/>
-
-**Build. Break. Debug. Improve. Repeat.**
-
-<sub>Powered by curiosity and probably one more terminal window than necessary.</sub>
-
-</div>
-
-<!--
-  NOTE:
-  GitHub stats, streaks, activity graphs, trophies, and typing effects
-  rely on third-party services. These services may be rate-limited or
-  temporarily unavailable. Private contribution counts may require
-  additional configuration and are not guaranteed by these URLs.
--->
