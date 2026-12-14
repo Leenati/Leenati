@@ -23,6 +23,7 @@ I'm a Node.js developer and server administrator interested in building reliable
 | [**Breadland**](https://breadland.fun/) | A Minecraft server network — gameplay systems, infrastructure, plugin integration and performance optimization. |
 | **Game tooling** | Experiments with recording, replays and utilities for games. |
 | [**Mega-Hack-Translate**](https://github.com/Leenati/Mega-Hack-Translate) | A repository related to the Mega Hack translation project. |
+| [**Showcase-Studio**](https://github.com/Leenati/Showcase-Studio) | A repository related to the Geometry Dash Showcase Studio project. |
 | [**Fluffy-Admin**](https://github.com/Leenati/Fluffy-Admin) | A public project repository. |
 
 ## Toolbox
